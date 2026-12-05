@@ -1,0 +1,3 @@
+# Lectura render environment: python3.12 -m venv .venv && .venv/bin/pip install -r python/requirements.txt
+# macOS: brew install cairo pango pkgconf ffmpeg   ·   Debian/Ubuntu: apt install libcairo2-dev libpango1.0-dev pkg-config ffmpeg
+manim==0.22.1

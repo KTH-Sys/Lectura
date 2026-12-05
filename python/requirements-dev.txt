@@ -1,0 +1,3 @@
+# Test tools: .venv/bin/pip install -r python/requirements-dev.txt
+-r requirements.txt
+pytest>=8

@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+data/
+.venv/
+.env*.local
+!.env.example
+
+# test caches
+__pycache__/
+.pytest_cache/
