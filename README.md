@@ -6,6 +6,12 @@ Type "Explain HashMaps in 30 seconds", or upload PDFs, slides or photos of handw
 
 Next.js 16 · Tailwind CSS 4 · OpenAI Responses API · Manim Community 0.22 · ffmpeg
 
+## Demo
+
+[![Lectura demo video](https://img.youtube.com/vi/EVgYYYgtMMQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=EVgYYYgtMMQ)
+
+▶ [Watch the demo on YouTube](https://www.youtube.com/watch?v=EVgYYYgtMMQ)
+
 ---
 
 ## Running it
